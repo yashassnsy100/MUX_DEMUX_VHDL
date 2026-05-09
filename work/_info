@@ -1,0 +1,175 @@
+m255
+K4
+z2
+!s11e vcom 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/YASHAS S/OneDrive/Desktop/Internship Project/Shift Register
+Edemux1x2
+Z0 w1778297716
+Z1 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z2 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 2
+Z3 dC:/Users/YASHAS S/OneDrive/Desktop/Internship Project/MUX and DEMUX
+Z4 8C:/Users/YASHAS S/OneDrive/Desktop/Internship Project/MUX and DEMUX/DEMUX.vhd
+Z5 FC:/Users/YASHAS S/OneDrive/Desktop/Internship Project/MUX and DEMUX/DEMUX.vhd
+l0
+L4 1
+VO=[bJD;2f^kU6Um:cK0NK3
+!s100 ]5UC]gVaIX:W]nfi;9W^]2
+Z6 OV;C;2020.1;71
+32
+Z7 !s110 1778297744
+!i10b 1
+Z8 !s108 1778297744.000000
+Z9 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/YASHAS S/OneDrive/Desktop/Internship Project/MUX and DEMUX/DEMUX.vhd|
+Z10 !s107 C:/Users/YASHAS S/OneDrive/Desktop/Internship Project/MUX and DEMUX/DEMUX.vhd|
+!i113 1
+Z11 o-work work -2002 -explicit
+Z12 tExplicit 1 CvgOpt 0
+Abehavioral
+R1
+R2
+DEx4 work 8 demux1x2 0 22 O=[bJD;2f^kU6Um:cK0NK3
+!i122 2
+l14
+L13 7
+Vhl:mFL3KDP]DcAo4NMDG00
+!s100 WIBRlcgZcfg7E<koK`Tal3
+R6
+32
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Edemux_tb
+Z13 w1778297729
+R1
+R2
+!i122 3
+R3
+Z14 8C:/Users/YASHAS S/OneDrive/Desktop/Internship Project/MUX and DEMUX/DEMUX_tb.vhd
+Z15 FC:/Users/YASHAS S/OneDrive/Desktop/Internship Project/MUX and DEMUX/DEMUX_tb.vhd
+l0
+L4 1
+VUJ1C3EOV7KG?H[<C8dJT70
+!s100 Aon6fj97;[]YiQ3^aXcNH1
+R6
+32
+R7
+!i10b 1
+R8
+Z16 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/YASHAS S/OneDrive/Desktop/Internship Project/MUX and DEMUX/DEMUX_tb.vhd|
+!s107 C:/Users/YASHAS S/OneDrive/Desktop/Internship Project/MUX and DEMUX/DEMUX_tb.vhd|
+!i113 1
+R11
+R12
+Atest
+R1
+R2
+DEx4 work 8 demux_tb 0 22 UJ1C3EOV7KG?H[<C8dJT70
+!i122 3
+l20
+Z17 L7 43
+VYfj_M47[QB>R]bkz4XYiW0
+!s100 ePI6l<nV[LjbQ[RU;G^VJ3
+R6
+32
+R7
+!i10b 1
+R8
+R16
+Z18 !s107 C:/Users/YASHAS S/OneDrive/Desktop/Internship Project/MUX and DEMUX/DEMUX_tb.vhd|
+!i113 1
+R11
+R12
+Emux2x1
+Z19 w1778297637
+R1
+R2
+!i122 0
+R3
+Z20 8C:/Users/YASHAS S/OneDrive/Desktop/Internship Project/MUX and DEMUX/MUX.vhd
+Z21 FC:/Users/YASHAS S/OneDrive/Desktop/Internship Project/MUX and DEMUX/MUX.vhd
+l0
+L4 1
+VbC7gQUl?EU[m=7b2e0D:H2
+!s100 ZRRID]`2W76Q`l81Y=8dk0
+R6
+32
+R7
+!i10b 1
+R8
+Z22 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/YASHAS S/OneDrive/Desktop/Internship Project/MUX and DEMUX/MUX.vhd|
+Z23 !s107 C:/Users/YASHAS S/OneDrive/Desktop/Internship Project/MUX and DEMUX/MUX.vhd|
+!i113 1
+R11
+R12
+Abehavioral
+R1
+R2
+DEx4 work 6 mux2x1 0 22 bC7gQUl?EU[m=7b2e0D:H2
+!i122 0
+l14
+L13 5
+VROfB?Zk<Fa]jQ=ojae9D10
+!s100 1RS<JkF]7H<k?^H08hCYH1
+R6
+32
+R7
+!i10b 1
+R8
+R22
+R23
+!i113 1
+R11
+R12
+Emux_tb
+Z24 w1778297655
+R1
+R2
+!i122 1
+R3
+Z25 8C:/Users/YASHAS S/OneDrive/Desktop/Internship Project/MUX and DEMUX/MUX_tb.vhd
+Z26 FC:/Users/YASHAS S/OneDrive/Desktop/Internship Project/MUX and DEMUX/MUX_tb.vhd
+l0
+L4 1
+V>hOoY1EHz5i4aMC0VdTzB3
+!s100 T72n`h6HD69Q_^FK578:M2
+R6
+32
+R7
+!i10b 1
+R8
+Z27 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/YASHAS S/OneDrive/Desktop/Internship Project/MUX and DEMUX/MUX_tb.vhd|
+Z28 !s107 C:/Users/YASHAS S/OneDrive/Desktop/Internship Project/MUX and DEMUX/MUX_tb.vhd|
+!i113 1
+R11
+R12
+Atest
+R1
+R2
+DEx4 work 6 mux_tb 0 22 >hOoY1EHz5i4aMC0VdTzB3
+!i122 1
+l20
+R17
+VQAC=NUafzhKJD;?cMGX4V0
+!s100 9b_^P3nICDMNA:M]dfB5M3
+R6
+32
+R7
+!i10b 1
+R8
+R27
+R28
+!i113 1
+R11
+R12

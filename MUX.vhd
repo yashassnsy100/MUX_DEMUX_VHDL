@@ -1,0 +1,17 @@
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+
+entity MUX2X1 is
+    Port(
+        A : in STD_LOGIC;
+        B : in STD_LOGIC;
+        S : in STD_LOGIC;
+        Y : out STD_LOGIC
+    );
+end MUX2X1;
+
+architecture Behavioral of MUX2X1 is
+begin
+    Y <= A when S='0' else
+         B;
+end Behavioral;

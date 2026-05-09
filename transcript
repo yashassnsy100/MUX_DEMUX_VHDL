@@ -1,0 +1,31 @@
+# Compile of MUX.vhd was successful.
+# Compile of MUX_tb.vhd was successful.
+# Compile of DEMUX.vhd was successful.
+# Compile of DEMUX_tb.vhd was successful.
+# 4 compiles, 0 failed with no errors.
+vsim -gui work.mux_tb(test)
+# vsim -gui work.mux_tb(test) 
+# Start time: 09:06:30 on May 09,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.mux_tb(test)
+# Loading work.mux2x1(behavioral)
+add wave *
+run 40 ns
+vsim -gui work.demux_tb(test)
+# ** Error: Acs sdne.
+# 
+#        Unable to replace existing ini file (C:/Users/YASHAS S/OneDrive/Desktop/Internship Project/MUX and DEMUX/MUX_DEMUX.mpf).  File can not be renamed.
+# End time: 09:11:54 on May 09,2026, Elapsed time: 0:05:24
+# Errors: 1, Warnings: 8
+# vsim -gui work.demux_tb(test) 
+# Start time: 09:11:54 on May 09,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.demux_tb(test)
+# Loading work.demux1x2(behavioral)
+add wave *
+run 40 ns
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf {C:/Users/YASHAS S/OneDrive/Desktop/Internship Project/MUX and DEMUX/wave.do}
